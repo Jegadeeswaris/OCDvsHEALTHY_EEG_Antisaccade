@@ -1,0 +1,4 @@
+model,emotion,n,accuracy,auc,auc_exact,auc_ci_low,auc_ci_high,sensitivity,specificity,f1
+EEGNet mean-embedding,negative,47,0.66,0.654,0.653986,0.487,0.808,0.708,0.609,0.68
+EEGNet mean-embedding,positive,47,0.617,0.67,0.67029,0.505,0.816,0.625,0.609,0.625
+EEGNet mean-embedding,neutral,47,0.66,0.685,0.684783,0.521,0.833,0.625,0.696,0.652
